@@ -26,6 +26,21 @@ const logoProjects = [
   { image: "/imgs/ourwork_5.png", alt: "Brand logo five" },
   { image: "/imgs/ourwork_6.png", alt: "Brand logo six" },
   { image: "/imgs/ourwork_7.png", alt: "Brand logo seven" },
+  { image: "/imgs/work-logos/soulfulbeginnings-scaled.jpg", alt: "Soulful Alphabet logo" },
+  { image: "/imgs/work-logos/Pure_Alllure_Hair-scaled.jpg", alt: "Pure Allure Hair logo" },
+  { image: "/imgs/work-logos/Nebby-scaled.jpg", alt: "Nebby Barber Supplies logo" },
+  { image: "/imgs/work-logos/progressiveapparel-scaled.jpg", alt: "Progressive Apparel Company logo" },
+  { image: "/imgs/work-logos/ontimetrucking-scaled.jpg", alt: "On Time Trucking logo" },
+  { image: "/imgs/work-logos/h4h-logo.png", alt: "Here 4 Homeowners logo" },
+  { image: "/imgs/work-logos/exoticblockhead-scaled.jpg", alt: "Exotic Blockhead Bullies logo" },
+  { image: "/imgs/work-logos/chrishicks-scaled.jpg", alt: "Christopher Hicks logo" },
+  { image: "/imgs/work-logos/logo-mane-attraction.jpg", alt: "Mane Attraction Salon & Barbershop logo" },
+  { image: "/imgs/work-logos/perfectionsmobiledetail-scaled.jpg", alt: "Perfection Mobile Detail Services logo" },
+  { image: "/imgs/work-logos/Bohio-scaled.jpg", alt: "Bohio Capital & Equity logo" },
+  { image: "/imgs/work-logos/bossladymanagement-scaled.jpg", alt: "Boss Lady Management Group logo" },
+  { image: "/imgs/work-logos/logo-lasakb.jpg", alt: "Lasakb logo" },
+  { image: "/imgs/work-logos/whosyourtaxman-scaled.jpg", alt: "Who's Your Tax Man? logo" },
+  { image: "/imgs/work-logos/trustabit-scaled.jpg", alt: "TrustaBit logo" },
 ];
 
 const webAppProjects = [

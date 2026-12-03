@@ -33,19 +33,7 @@ const projects = [
   { title: "Logo Design Project", image: "/imgs/ourwork_2.svg", category: "logo" },
 ] as const;
 
-const homepageProjects = [
-  ...projects,
-  { title: "Chick-fil-A", image: "/imgs/ourwork_1.png", category: "logo" },
-  { title: "Dollar General", image: "/imgs/ourwork_2.png", category: "logo" },
-  { title: "NYC Health", image: "/imgs/ourwork_3.png", category: "logo" },
-  { title: "CDC", image: "/imgs/ourwork_4.png", category: "logo" },
-  { title: "GSA", image: "/imgs/ourwork_5.png", category: "logo" },
-  { title: "DRC INSIGHT", image: "/imgs/ourwork_6.png", category: "logo" },
-  { title: "PubliQ Software", image: "/imgs/ourwork_7.png", category: "logo" },
-] as const;
-
 type OurWorkProps = {
-  includeHomepageLogos?: boolean;
   showTabs?: boolean;
   showDescription?: boolean;
   showButton?: boolean;
@@ -54,7 +42,6 @@ type OurWorkProps = {
 };
 
 export default function OurWork({
-  includeHomepageLogos = false,
   showTabs = true,
   showDescription = true,
   showButton = true,
@@ -66,11 +53,9 @@ export default function OurWork({
   const sliderRef = useRef<HTMLDivElement>(null);
   const galleryId = useId();
   const headingId = useId();
-  const portfolioProjects = includeHomepageLogos ? homepageProjects : projects;
-
   const filteredProjects = useMemo(
-    () => portfolioProjects.filter((project) => activeCategory === "all" || project.category === activeCategory),
-    [activeCategory, portfolioProjects],
+    () => projects.filter((project) => activeCategory === "all" || project.category === activeCategory),
+    [activeCategory],
   );
 
   useEffect(() => {
@@ -146,7 +131,7 @@ export default function OurWork({
               >
                 {category.label}
                 <span className={styles.tabCount}>
-                  {category.value === "all" ? portfolioProjects.length : portfolioProjects.filter((project) => project.category === category.value).length}
+                  {category.value === "all" ? projects.length : projects.filter((project) => project.category === category.value).length}
                 </span>
               </button>
             ))}

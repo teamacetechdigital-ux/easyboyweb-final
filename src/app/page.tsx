@@ -13,6 +13,7 @@ import skill6 from "../../public/imgs/skill6.svg";
 import WhoWeAre from "../components/sections/WhoWeAre";
 import LetUsHelp from "../components/sections/LetUsHelp";
 import OurWork from "../components/sections/OurWork";
+import ClientLogos from "../components/sections/ClientLogos";
 import Testimonials from "../components/sections/Testimonials";
 import EasyBoyWebPro from "../components/sections/EasyBoyWebPro"
 import HomeHero from "../components/sections/HomeHero";
@@ -131,7 +132,8 @@ export default function HomePage() {
       <ServicesSlider />
       <LetUsHelp />
       <WhoWeAre />
-      <div id="selected-work"><OurWork includeHomepageLogos /></div>
+      <div id="selected-work"><OurWork /></div>
+      <ClientLogos />
 
 
       <section className="why-choose-section">

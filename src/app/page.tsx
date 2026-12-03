@@ -131,7 +131,7 @@ export default function HomePage() {
       <ServicesSlider />
       <LetUsHelp />
       <WhoWeAre />
-      <div id="selected-work"><OurWork /></div>
+      <div id="selected-work"><OurWork includeHomepageLogos /></div>
 
 
       <section className="why-choose-section">

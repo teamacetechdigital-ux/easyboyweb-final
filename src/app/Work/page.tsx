@@ -19,13 +19,6 @@ const websiteProjects = [
 ];
 
 const logoProjects = [
-  { image: "/imgs/ourwork_1.png", alt: "Brand logo one" },
-  { image: "/imgs/ourwork_2.png", alt: "Brand logo two" },
-  { image: "/imgs/ourwork_3.png", alt: "Brand logo three" },
-  { image: "/imgs/ourwork_4.png", alt: "Brand logo four" },
-  { image: "/imgs/ourwork_5.png", alt: "Brand logo five" },
-  { image: "/imgs/ourwork_6.png", alt: "Brand logo six" },
-  { image: "/imgs/ourwork_7.png", alt: "Brand logo seven" },
   { image: "/imgs/work-logos/soulfulbeginnings-scaled.jpg", alt: "Soulful Alphabet logo" },
   { image: "/imgs/work-logos/Pure_Alllure_Hair-scaled.jpg", alt: "Pure Allure Hair logo" },
   { image: "/imgs/work-logos/Nebby-scaled.jpg", alt: "Nebby Barber Supplies logo" },
